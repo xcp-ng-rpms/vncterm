@@ -3,7 +3,7 @@
 Summary: vncterm tty to vnc utility
 Name: vncterm
 Version: 10.2.2
-Release: 1%{?xsrel}%{?dist}
+Release: 1%{?xsrel}~ydi.1%{?dist}
 License: GPL
 Group: System/Hypervisor
 Source0: vncterm-10.2.2.tar.gz
